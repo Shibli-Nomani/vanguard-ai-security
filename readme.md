@@ -1,5 +1,5 @@
 # Vanguard AI Security
-
+![alt text](image-26.png)
 ## Linux Command
 - Acitvate WSL from terminal
 ```sh
